@@ -1,1 +1,1 @@
-# LinaerSearch
+# LinearSearch
